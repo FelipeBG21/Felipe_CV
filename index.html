@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Felipe Bohórquez Giraldo — CV</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Serif:wght@500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#15171c;
+    --ink-soft:#4a4f5a;
+    --ink-faint:#878d99;
+    --paper:#fafaf8;
+    --line:#e4e3dd;
+    --accent:#4b3fd6;
+    --accent-soft:#ece9fb;
+    --maxw:760px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{-webkit-text-size-adjust:100%;}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'IBM Plex Sans',system-ui,sans-serif;
+    font-size:15px;
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+    padding:0 20px 64px;
+  }
+  .wrap{max-width:var(--maxw);margin:0 auto;}
+
+  /* ---- header ---- */
+  header{
+    position:relative;
+    padding:54px 0 30px;
+    border-bottom:1px solid var(--line);
+    overflow:hidden;
+  }
+  .trace{
+    position:absolute;inset:0;
+    width:100%;height:100%;
+    opacity:.5;
+    pointer-events:none;
+  }
+  .name{
+    font-family:'IBM Plex Serif',serif;
+    font-weight:600;
+    font-size:clamp(30px,7vw,44px);
+    letter-spacing:-.01em;
+    line-height:1.05;
+    position:relative;
+  }
+  .role{
+    margin-top:12px;
+    font-size:clamp(14px,3.6vw,16px);
+    color:var(--ink-soft);
+    max-width:46ch;
+    position:relative;
+  }
+  .role b{color:var(--ink);font-weight:600;}
+  .contact{
+    margin-top:18px;
+    display:flex;flex-wrap:wrap;gap:8px 16px;
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12.5px;
+    position:relative;
+  }
+  .contact a,.contact span{color:var(--ink-soft);text-decoration:none;display:inline-flex;align-items:center;gap:6px;}
+  .contact a:hover{color:var(--accent);}
+  .dot{width:4px;height:4px;border-radius:50%;background:var(--accent);display:inline-block;}
+
+  /* ---- sections ---- */
+  section{padding:30px 0;border-bottom:1px solid var(--line);}
+  section:last-of-type{border-bottom:none;}
+  .sec-title{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:11px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    color:var(--accent);
+    margin-bottom:20px;
+  }
+
+  .entry{margin-bottom:22px;}
+  .entry:last-child{margin-bottom:0;}
+  .entry-top{
+    display:flex;justify-content:space-between;align-items:baseline;
+    gap:16px;flex-wrap:wrap;
+  }
+  .entry-org{font-weight:600;font-size:15.5px;}
+  .entry-org a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--line);}
+  .entry-org a:hover{color:var(--accent);border-color:var(--accent);}
+  .entry-date{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:12px;color:var(--ink-faint);white-space:nowrap;
+  }
+  .entry-sub{
+    font-style:italic;color:var(--ink-soft);font-size:14px;margin-top:1px;
+    display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;
+  }
+  .entry-loc{font-style:normal;font-family:'IBM Plex Mono',monospace;font-size:11.5px;color:var(--ink-faint);}
+  ul.items{list-style:none;margin-top:10px;}
+  ul.items li{
+    position:relative;padding-left:18px;margin-bottom:7px;
+    color:var(--ink-soft);font-size:14px;line-height:1.5;
+  }
+  ul.items li::before{
+    content:"";position:absolute;left:0;top:9px;
+    width:5px;height:5px;border-radius:1px;background:var(--accent);
+    transform:rotate(45deg);
+  }
+  .course{font-size:13px;color:var(--ink-faint);font-style:italic;margin-top:5px;}
+  .course b{color:var(--ink-soft);font-style:normal;font-weight:500;}
+
+  /* skills / distinctions key-value rows */
+  .kv{display:flex;gap:10px;margin-bottom:8px;font-size:14px;align-items:baseline;}
+  .kv .k{
+    font-weight:600;color:var(--ink);min-width:165px;flex-shrink:0;
+    font-size:13px;
+  }
+  .kv .v{color:var(--ink-soft);}
+  @media(max-width:520px){
+    .kv{flex-direction:column;gap:1px;margin-bottom:12px;}
+    .kv .k{min-width:0;}
+  }
+
+  /* print */
+  footer{
+    padding:34px 0 0;
+    display:flex;flex-direction:column;align-items:center;gap:8px;
+  }
+  .rbm{width:200px;height:auto;opacity:.85;}
+  .footnote{
+    font-family:'IBM Plex Mono',monospace;
+    font-size:10.5px;letter-spacing:.05em;color:var(--ink-faint);
+  }
+  @media print{
+    body{background:#fff;padding:0;font-size:11px;}
+    .trace,footer{display:none;}
+    section{padding:14px 0;}
+    header{padding:0 0 14px;}
+    a{color:var(--ink)!important;}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <svg class="trace" viewBox="0 0 760 240" preserveAspectRatio="none" aria-hidden="true">
+      <line x1="300" y1="0" x2="300" y2="240" stroke="var(--accent)" stroke-width="1" stroke-dasharray="4 5" opacity=".45"/>
+      <path d="M0,150 C60,150 110,148 150,146 C200,143 250,140 290,138 C298,137 300,90 308,70 C320,42 340,60 352,96 C366,134 390,152 430,150 C500,147 560,150 620,149 C690,148 740,150 760,150"
+            fill="none" stroke="var(--accent)" stroke-width="2" opacity=".55"/>
+    </svg>
+    <h1 class="name">Felipe Bohórquez Giraldo</h1>
+    <p class="role"><b>Ingénieur en mécatronique</b> (Université EIA) &nbsp;·&nbsp; <b>Diplôme d'ingénieur</b> (ENSTA Paris)</p>
+    <div class="contact">
+      <span><span class="dot"></span>75012 Paris, France</span>
+      <a href="tel:+33602498235">+33 6 02 49 82 35</a>
+      <a href="mailto:f.bohorquez.giraldo@gmail.com">f.bohorquez.giraldo@gmail.com</a>
+      <a href="https://www.linkedin.com/in/felipe-bohorquez-giraldo/" target="_blank" rel="noopener">linkedin.com/in/felipe-bohorquez-giraldo</a>
+    </div>
+  </header>
+
+  <section>
+    <div class="sec-title">Formation</div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <span class="entry-org">ENSTA Paris</span>
+        <span class="entry-date">Août 2022 — Sep. 2024</span>
+      </div>
+      <div class="entry-sub">
+        <span>Diplôme d'Ingénieur — Spécialisation en <a href="https://synapses.ensta-paris.fr/catalogue/parcours/1059/2A-MIN-IAC-mineure-ia-cyber-physique" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:none;">Intelligence Artificielle et Cyber-physique</a></span>
+        <span class="entry-loc">Palaiseau, France</span>
+      </div>
+      <p class="course"><b>Cours pertinents :</b> Systèmes parallèles, Apprentissage automatique</p>
+    </div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <span class="entry-org">Université EIA</span>
+        <span class="entry-date">Jan. 2018 — Déc. 2024</span>
+      </div>
+      <div class="entry-sub">
+        <span>Ingénierie mécatronique en double diplôme à l'ENSTA Paris</span>
+        <span class="entry-loc">Medellín, Colombie</span>
+      </div>
+      <p class="course"><b>Cours pertinents :</b> Analyse numérique, Théorie du contrôle, Modélisation et simulation numérique</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-title">Compétences</div>
+    <div class="kv"><span class="k">Langages</span><span class="v">Python, C++, Matlab/Simulink, SQL, Java, Julia</span></div>
+    <div class="kv"><span class="k">Conception mécanique</span><span class="v">Autodesk Inventor, Inventor Nastran</span></div>
+    <div class="kv"><span class="k">Machine Learning</span><span class="v">scikit-learn, OpenCV, PyTorch, Google Colab, Git, Boltzmann Machines</span></div>
+    <div class="kv"><span class="k">Langues</span><span class="v">Espagnol (natif), Anglais (courant), Français (C1), Portugais (A2)</span></div>
+  </section>
+
+  <section>
+    <div class="sec-title">Expérience Professionnelle</div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <span class="entry-org"><a href="https://www.ibens.bio.ens.psl.eu/" target="_blank" rel="noopener">Institut de Biologie de l'ENS — IBENS</a></span>
+        <span class="entry-date">Octobre 2024 — Aujourd'hui</span>
+      </div>
+      <div class="entry-sub">
+        <span>Ingénieur en Neuroscience</span>
+        <span class="entry-loc">Paris, France</span>
+      </div>
+      <ul class="items">
+        <li>Modélisation d'enregistrements corticaux avec Julia à l'aide de Machines de Boltzmann Restreintes Modifiées, pour comprendre la communication inter- et intra-régionale (sous-régions).</li>
+        <li>Réplication, scalabilité à grande échelle et comparaison des résultats sur de nouveaux ensembles de données en vue de la publication d'un article scientifique.</li>
+        <li>Développement d'un pipeline d'analyse pour un paradigme de discrimination tactile chez la souris, combinant PCA, ICA, normalisation par Z-score et analyse péri-événementielle pour étudier le codage de l'anticipation (<i>expectancy coding</i>) à travers plusieurs régions corticales.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <span class="entry-org"><a href="https://www.bancolombia.com/personas" target="_blank" rel="noopener">Bancolombia</a></span>
+        <span class="entry-date">Jan. 2022 — Juil. 2022</span>
+      </div>
+      <div class="entry-sub">
+        <span>Stagiaire Ingénieur Logiciel</span>
+        <span class="entry-loc">Medellín, Colombie</span>
+      </div>
+      <ul class="items">
+        <li>Création de tableaux de bord dans Power BI à partir de modélisation dimensionnelle pour faciliter l'analyse client.</li>
+        <li>Développement d'un prototype d'application PowerApps intégrant Power Automate pour automatiser la collecte de données des indicateurs de développement de plus de 20 équipes en Colombie, El Salvador, Guatemala et Panama.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-title">Projets</div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <span class="entry-org">Classification d'images supervisée</span>
+        <span class="entry-date">Déc. 2022 — Jan. 2023</span>
+      </div>
+      <div class="entry-sub"><span style="font-family:'IBM Plex Mono',monospace;font-style:normal;font-size:12px;">Python · PyTorch · scikit-learn · Colab</span></div>
+      <ul class="items">
+        <li>Entraîné et comparé plusieurs CNN pré-entraînés (ResNet18, WideResNet, AlexNet) contre leurs homologues non pré-entraînés et des méthodes classiques (SVM, Random Forest), avec des performances supérieures pour les réseaux neuronaux.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-top">
+        <span class="entry-org">Robot SCARA</span>
+        <span class="entry-date">Août 2021 — Nov. 2021</span>
+      </div>
+      <div class="entry-sub"><span style="font-family:'IBM Plex Mono',monospace;font-style:normal;font-size:12px;">Matlab/Simulink · Autodesk Inventor</span></div>
+      <ul class="items">
+        <li>Conception des systèmes mécaniques et électriques d'un manipulateur robotique SCARA à trois degrés de liberté à l'aide d'Autodesk Inventor.</li>
+        <li>Mise en œuvre d'algorithmes cinématiques directs et inverses, à l'aide de Matlab et Arduino, pour contrôler le mouvement des articulations à l'aide de régulateurs PID.</li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <div class="sec-title">Distinctions académiques</div>
+    <div class="kv"><span class="k">Bateau RC — 1ʳᵉ place (2019)</span><span class="v">Conception mécanique et développement de réseaux</span></div>
+    <div class="kv"><span class="k">Tableau d'honneur (2018-1)</span><span class="v">Prix décerné pour l'excellence académique</span></div>
+    <div class="kv"><span class="k">Tableau d'honneur (2018-2)</span><span class="v">Prix décerné pour l'excellence académique</span></div>
+    <div class="kv"><span class="k">Sumo Robot — 1ʳᵉ place (2018)</span><span class="v">Conception électronique et programmation Arduino</span></div>
+  </section>
+
+  <footer>
+    <svg class="rbm" viewBox="0 0 320 90" aria-hidden="true">
+      <!-- edges: every hidden node to every visible node -->
+      <g stroke="var(--accent)" stroke-width="1" opacity=".32">
+        <line x1="60" y1="20" x2="40"  y2="70"/><line x1="60" y1="20" x2="100" y2="70"/><line x1="60" y1="20" x2="160" y2="70"/><line x1="60" y1="20" x2="220" y2="70"/><line x1="60" y1="20" x2="280" y2="70"/>
+        <line x1="130" y1="20" x2="40"  y2="70"/><line x1="130" y1="20" x2="100" y2="70"/><line x1="130" y1="20" x2="160" y2="70"/><line x1="130" y1="20" x2="220" y2="70"/><line x1="130" y1="20" x2="280" y2="70"/>
+        <line x1="200" y1="20" x2="40"  y2="70"/><line x1="200" y1="20" x2="100" y2="70"/><line x1="200" y1="20" x2="160" y2="70"/><line x1="200" y1="20" x2="220" y2="70"/><line x1="200" y1="20" x2="280" y2="70"/>
+        <line x1="270" y1="20" x2="40"  y2="70"/><line x1="270" y1="20" x2="100" y2="70"/><line x1="270" y1="20" x2="160" y2="70"/><line x1="270" y1="20" x2="220" y2="70"/><line x1="270" y1="20" x2="280" y2="70"/>
+      </g>
+      <!-- hidden units -->
+      <g fill="var(--paper)" stroke="var(--accent)" stroke-width="1.4">
+        <circle cx="60" cy="20" r="5.5"/><circle cx="130" cy="20" r="5.5"/><circle cx="200" cy="20" r="5.5"/><circle cx="270" cy="20" r="5.5"/>
+      </g>
+      <!-- visible units -->
+      <g fill="var(--accent)">
+        <circle cx="40" cy="70" r="5.5"/><circle cx="100" cy="70" r="5.5"/><circle cx="160" cy="70" r="5.5"/><circle cx="220" cy="70" r="5.5"/><circle cx="280" cy="70" r="5.5"/>
+      </g>
+    </svg>
+    <p class="footnote">h&nbsp;·&nbsp;couche cachée &nbsp;|&nbsp; v&nbsp;·&nbsp;couche visible</p>
+  </footer>
+
+</div>
+</body>
+</html>
